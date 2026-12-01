@@ -2,6 +2,7 @@
 # Lists of Papers
 
 ## Preprints
+1. "The role of hierarchy in Galactic molecular clouds", Kotora Sasaki, Nario Kuno, Hajime Fukushima, Shingo Nozaki, accepted for publication in PASJ, [arXiv: 2611.33956](https://arxiv.org/abs/2611.33956)
 
 ## Published in refereed journals
 
